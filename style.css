@@ -58,6 +58,9 @@ main{
     gap: 3vh;
 }
 
+.exception div{
+    width: 60%;
+}
 .Card{
     display: flex;
     flex-direction: column;
